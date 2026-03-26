@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>移動堡壘防禦 - V0.4 (模組化版本)</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #1a252f;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            font-family: 'Courier New', Courier, monospace;
+            user-select: none;
+        }
+        canvas {
+            box-shadow: 0 0 20px rgba(0,0,0,0.8);
+            image-rendering: pixelated;
+        }
+    </style>
+</head>
+<body>
+
+<canvas id="gameCanvas" width="800" height="450"></canvas>
+
+<script src="js/settings.js"></script>
+<script src="js/world.js"></script>
+<script src="js/player.js"></script>
+<script src="js/units.js"></script>
+<script src="js/enemies.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
